@@ -211,4 +211,3 @@ O modelo foi ajustado utilizando a estrutura de mensagens em formato de ChatML:
 
 Desenvolvido por **[Telespy](https://github.com/Telespy)**.
 Se este projeto foi útil para você, considere deixar uma ⭐️ no repositório!
-# fine-tuning-IA
